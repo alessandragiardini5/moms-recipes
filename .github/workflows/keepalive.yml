@@ -1,8 +1,8 @@
-# Reads the favorites table once a day so the free Supabase project isn't paused for inactivity.
+# Reads the favorites table every 6 hours so the free Supabase project isn't paused for inactivity.
 name: Keep favorites database awake
 on:
   schedule:
-    - cron: "23 13 * * *"
+    - cron: "23 */6 * * *"
   workflow_dispatch:
 jobs:
   ping:
