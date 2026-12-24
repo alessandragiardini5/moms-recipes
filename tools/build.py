@@ -181,7 +181,6 @@ def index_page():
     cats = ["All"] + sorted({r["cat"] for r in RECIPES})
     body = f"""<section class="hero">
   <h1>From the kitchen of Mom</h1>
-  <p>Recipes copied from her cow-print cards. {len(RECIPES)} recipes so far.</p>
 </section>
 <section class="favsec">
   <h2 class="sech"><span class="hearticon">{HEART}</span> Favorites</h2>
