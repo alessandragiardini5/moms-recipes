@@ -52,11 +52,6 @@ button{font:inherit;color:inherit;background:none;border:0;padding:0;cursor:poin
 .typed ul{list-style:none;margin:0;padding:0;font-size:clamp(.9rem,4.4cqmin,1.4rem)}
 .typed li{border-bottom:1px dashed var(--line);padding:.32em 0}
 
-.big{font-family:var(--serif);font-weight:600;font-size:clamp(2.1rem,7vw,4.4rem);line-height:1.15;letter-spacing:-.02em;margin:0}
-.big span{display:block;opacity:0;transform:translateY(14px);transition:opacity .9s,transform .9s}
-.on .big span{opacity:1;transform:none}
-.on .big span:nth-child(2){transition-delay:1.3s}.on .big span:nth-child(3){transition-delay:2.6s;color:var(--red)}
-#lines{width:100%;height:100%;position:absolute;inset:0;padding:20px}
 #note{overflow-y:auto;justify-content:safe center}
 .letter{font-family:var(--hand);font-weight:500;color:var(--blue);font-size:clamp(1.7rem,5vw,2.5rem);line-height:1.3;max-width:21em;text-align:left}
 .letter p{margin:0 0 .6em}
@@ -117,17 +112,11 @@ button{font:inherit;color:inherit;background:none;border:0;padding:0;cursor:poin
   <p class="hint" id="cardhint" aria-live="polite"></p>
 </section>
 
-<section class="scene" id="sum">
-  <button id="lines"><p class="big"><span>55 recipes.</span><span>Most of them Grandma's.</span><span>All of them yours.</span></p><p class="hint">Tap to keep going</p></button>
-</section>
-
 <section class="scene" id="note">
   <div class="letter">
     <!-- ALI'S MESSAGE: edit the lines below -->
-    <p>Mom,</p>
-    <p>Your recipe cards are all together now, with the stains and the notes in the margins, so they can never get lost.</p>
-    <p>Merry Christmas. I love you.</p>
-    <p>Ali</p>
+    <p>Merry Christmas Mommy!</p>
+    <p>I love you,<br>Ali</p>
   </div>
   <a class="go" id="go" href="../">Open your recipe box</a>
 </section>
@@ -164,9 +153,8 @@ $('deck').onclick = function(){
     $('flip').classList.remove('in'); $('flip').classList.add('turned');
     $('cardhint').textContent = n < CARDS.length - 1 ? 'Tap for the next card' : 'And 50 more. Tap to keep going'; pause(900);
   } else if (++n < CARDS.length) deal();
-  else { show('sum'); pause(3200); }
+  else show('note');
 };
-$('lines').onclick = function(){ if (!busy) show('note'); };
 $('go').onclick = function(e){
   e.preventDefault();
   if (!PREVIEW) try { localStorage.setItem('momGiftOpened', '1'); } catch (x) {}
