@@ -1310,21 +1310,145 @@ RECIPES = [
  "tips":["Oven-bag chart (on the back): half bone-in ham (8–10 lb) 2–2½ hr; boneless half ham (10–12 lb) 2¼–2¾ hr with ½ cup water; spiral-sliced ham (8–10 lb) 1½–1¾ hr, cut side down — all to 140°F."],
  "notes":[]
 },
-]
-
-# Recipes waiting on missing info.
-# Pizza: Ali is checking whether there's a second "Pizza Crust ②" card. Card photos are in cards/on-hold/
-# (pizza-crust-card1 + back, pizza-card2 + back). Agreed: one "Pizza" recipe; 1 tbsp olive oil total on the crusts.
-# Mystery cake (batch 7): only the back of the card (9x13 cake, 350°F, brown-sugar glaze topping with nuts) —
-# photo in cards/on-hold/mystery-cake-back.jpg. Waiting for the matching front card.
-# Batch 8 holds (photos in cards/on-hold/):
-# Mandarin Orange Cake (Lois Dotson; card says "(over)" — need the back: nuts, pan, temp, time);
-# Marinated Mushrooms (front + back complete, but the back says "over…" — waiting for a possible 3rd side; goes in Appetizers);
-# Oysters Rockefeller Spread (same cookbook page as Layered Seafood Spread; method on the next page; Appetizers).
-ON_HOLD = [
+{
+ "id":"marinated-mushrooms","title":"Marinated Mushrooms","cat":"Appetizers",
+ "card":"marinated-mushrooms.jpg","back":"marinated-mushrooms-back.jpg","cook":0,
+ "facts":[["Marinate","Several hours or overnight"]],
+ "groups":[{"items":[
+   {"q":1/3,"u":"cup","i":"wine vinegar"},
+   {"q":1/3,"u":"cup","i":"olive oil"},
+   {"q":1/3,"u":"cup","i":"salad oil"},
+   {"q":1,"u":"tbsp","i":"finely chopped parsley"},
+   {"q":0.5,"u":"tsp","i":"salt"},
+   {"q":0.5,"u":"tsp","i":"pepper"},
+   {"q":0.5,"u":"tsp","i":"sugar"},
+   {"q":1,"u":"tbsp","i":"lemon juice"},
+   {"q":1,"i":"clove garlic, mashed"},
+   {"q":2,"u":"lb","i":"small fresh mushrooms"}]}],
+ "steps":[
+   {"s":"Combine all the ingredients except the mushrooms. Shake well."},
+   {"s":"Add the mushrooms and cover."},
+   {"s":"Marinate several hours or overnight."}],
+ "tips":["Yum yum!",
+   "No wine vinegar? Use 2 tbsp balsamic vinegar and add 1–2 pinches of salt.",
+   "If substituting red wine for the wine vinegar, begin with 1 tbsp. May need extra salt."],
+ "notes":[]
+},
+{
+ "id":"creamed-corn","title":"Creamed Corn","cat":"Breads & Sides",
+ "card":"creamed-corn.jpg","cook":5,
+ "facts":[["Simmer","5 min"]],
+ "groups":[{"items":[
+   {"q":2,"u":"package","i":"frozen kernel corn","nus":"20 oz total","ge":283},
+   {"q":8,"u":"oz","i":"whipping cream","nus":"½ pint"},
+   {"q":8,"u":"oz","i":"homogenized milk","nus":"½ pint"},
+   {"q":1,"u":"tsp","i":"salt"},
+   {"q":0.25,"u":"tsp","i":"MSG","n":"optional"},
+   {"q":6,"u":"tsp","i":"sugar"},
+   {"q":1,"u":"pinch","i":"white or cayenne pepper"},
+   {"q":2,"u":"tbsp","i":"melted butter"},
+   {"q":2,"u":"tbsp","i":"flour"}]}],
+ "steps":[
+   {"s":"Put everything except the butter and flour in a pot and bring to a boil."},
+   {"s":"Simmer for 5 minutes.","t":5},
+   {"s":"Blend the butter with the flour, stir it into the corn until well mixed, and take the pot off the heat."}],
+ "tips":["Variation: put the finished corn in a heatproof casserole, sprinkle with Parmesan cheese, and brown evenly under the broiler."],
+ "notes":[]
+},
+{
+ "id":"salsa","title":"Salsa","cat":"Appetizers",
+ "card":"salsa.jpg","cook":0,
+ "facts":[["Makes","cups",2]],
+ "groups":[{"items":[
+   {"q":1,"u":"can","i":"Del Monte Mexican-style stewed tomatoes","nus":"14½ oz","ge":411},
+   {"q":0.5,"u":"cup","i":"finely chopped onion","gpc":150},
+   {"q":2,"u":"tsp","i":"chopped fresh cilantro"},
+   {"q":2,"u":"tsp","i":"lemon juice"},
+   {"q":1,"i":"small clove garlic, minced"},
+   {"q":0.125,"u":"tsp","i":"fresh ground black pepper"},
+   {"q":0.125,"u":"tsp","i":"hot pepper sauce"}]}],
+ "steps":[
+   {"s":"Place the tomatoes in a blender and run for 2 seconds."},
+   {"s":"Combine with the onion, cilantro, lemon juice, garlic, black pepper and pepper sauce."}],
+ "notes":[]
+},
+{
+ "id":"yam-souffle","title":"Yam Soufflé","cat":"Breads & Sides",
+ "card":"yam-souffle.jpg","cook":0,
+ "facts":[["Dish","Greased casserole"]],
+ "groups":[
+   {"name":"Yams","items":[
+     {"q":1,"u":"can","i":"sweet potatoes","n":"large can, vacuum packed; if packed in syrup, drain"},
+     {"q":1,"u":"stick","i":"butter","ge":113},
+     {"q":0.75,"u":"cup","i":"sugar","gpc":200},
+     {"q":1,"u":"tsp","i":"vanilla"}]},
+   {"name":"Topping","items":[
+     {"q":1,"u":"cup","i":"brown sugar","gpc":213},
+     {"q":1/3,"u":"cup","i":"flour","gpc":125},
+     {"q":1,"u":"cup","i":"nuts","gpc":120},
+     {"q":1/3,"u":"cup","i":"butter","gpc":227}]}],
+ "steps":[
+   {"s":"Mash the sweet potatoes, then mix in the butter, sugar and vanilla well."},
+   {"s":"Put in a greased casserole pan."},
+   {"s":"Mix the topping ingredients until crumbly."},
+   {"s":"Sprinkle the topping over the sweet potatoes and bake.","added":True}],
+ "notes":["The card doesn't give an oven temperature or baking time."]
+},
+{
+ "id":"spicy-tomato-sauce","title":"Spicy Tomato Sauce","cat":"Mains",
+ "card":"spicy-tomato-sauce.jpg","cook":0,
+ "facts":[["Serve","Over spaghetti"]],
+ "groups":[{"items":[
+   {"q":0.25,"u":"cup","i":"olive oil"},
+   {"q":1,"u":"cup","i":"minced onion","gpc":150},
+   {"q":2,"u":"tbsp","i":"minced parsley"},
+   {"q":0.5,"u":"tsp","i":"Italian seasoning"},
+   {"q":1,"q2":2,"i":"cloves garlic, minced"},
+   {"q":1,"u":"tsp","i":"salt"},
+   {"q":0.25,"u":"tsp","i":"pepper"},
+   {"q":1,"u":"tsp","i":"Worcestershire sauce"},
+   {"q":8,"u":"oz","i":"tomato sauce"},
+   {"q":1,"u":"can","i":"tomato paste","nus":"4 oz","ge":113},
+   {"q":2,"u":"can","i":"cut-up tomatoes","n":"juice of one can only","nus":"14½ oz each","ge":411},
+   {"q":1.5,"u":"lb","i":"ground meat"},
+   {"i":"spaghetti"}]}],
+ "steps":[
+   {"s":"Sauté the onion in the olive oil until yellow."},
+   {"s":"Slowly add the parsley, Italian seasoning, garlic, salt, pepper, Worcestershire, tomato sauce, tomato paste, and the tomatoes with the juice of one can only. Simmer together."},
+   {"s":"Meanwhile, fry the ground meat."},
+   {"s":"Add the meat to the sauce mixture and serve over spaghetti."}],
+ "tips":["I use scissors to cut the parsley finely."],
+ "notes":[]
+},
+{
+ "id":"mandarin-orange-cake","title":"Mandarin Orange Cake","cat":"Desserts",
+ "card":"mandarin-orange-cake.jpg","back":"mandarin-orange-cake-back.jpg","cook":30,
+ "facts":[["Oven","350°F"],["Bake","Test at 30 min"],["Pan","9×13"],["Serves","12–18"]],
+ "groups":[
+   {"name":"Cake","items":[
+     {"q":2,"u":"cup","i":"flour","gpc":125},
+     {"q":2,"u":"cup","i":"sugar","gpc":200},
+     {"q":2,"i":"eggs, beaten"},
+     {"q":2,"u":"tsp","i":"vanilla","n":"add to the eggs"},
+     {"q":2,"u":"can","i":"mandarin oranges, well drained","n":"small cans"}]},
+   {"name":"Topping","items":[
+     {"q":4,"u":"tbsp","i":"melted butter"},
+     {"q":6,"u":"tbsp","i":"milk"},
+     {"q":2,"u":"cup","i":"brown sugar, packed","gpc":213},
+     {"q":1,"u":"cup","i":"nuts, coarsely chopped","n":"pecans, walnuts, or mixed","gpc":120}]}],
+ "steps":[
+   {"s":"Mix the dry ingredients together."},
+   {"s":"Add the remaining cake ingredients, but not the nuts. Beat for 3 minutes with a mixer at medium speed.","t":3},
+   {"s":"Pour into a greased and floured 9×13 pan."},
+   {"s":"Bake at 350°F. Test for doneness after 30 minutes.","t":30},
+   {"s":"For the topping, mix the melted butter, milk and brown sugar in that order. Bring to a boil."},
+   {"s":"Prick the hot cake with a fork so the topping will soak in evenly. Pour the topping over the hot cake, and continue pricking as you pour."},
+   {"s":"Sprinkle with the nuts and press them into the glaze."}],
+ "notes":["The card doesn't list any baking soda or baking powder. Was it left off?"]
+},
 {
  "id":"pizza","title":"Pizza","cat":"Mains",
- "card":"on-hold/pizza-crust-card1.jpg","back":"on-hold/pizza-crust-card1-back.jpg","cook":20,
+ "card":"pizza.jpg","back":"pizza-back.jpg","cook":20,
  "facts":[["Oven","425°F"],["Bake","20 min"],["Makes","pizzas",2]],
  "groups":[
    {"name":"Crust","items":[
@@ -1336,7 +1460,7 @@ ON_HOLD = [
      {"q":2,"u":"tbsp","i":"olive oil"},
      {"q":1,"u":"tbsp","i":"olive oil","n":"for the crusts, plus more for the pans"}]},
    {"name":"Sauce","items":[
-     {"q":16,"u":"oz","i":"can tomato sauce"},
+     {"q":16,"u":"oz","i":"tomato sauce","n":"1 large or 2 small cans, with tomato bits if available"},
      {"q":0.5,"u":"tsp","i":"salt"},
      {"q":0.5,"u":"tsp","i":"oregano"},
      {"q":0.25,"u":"tsp","i":"pepper"},
@@ -1354,3 +1478,9 @@ ON_HOLD = [
  "notes":[]
 },
 ]
+
+# Recipes waiting on missing info.
+# (Pizza went live Dec 25, 2026; the cow-print duplicate card is kept as cards/on-hold/pizza-card2*.jpg.)
+# Batch 8 holds (photos in cards/on-hold/):
+# Oysters Rockefeller Spread (same cookbook page as Layered Seafood Spread; method on the next page; Appetizers).
+ON_HOLD = []
