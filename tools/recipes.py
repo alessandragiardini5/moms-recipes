@@ -1374,8 +1374,8 @@ RECIPES = [
 },
 {
  "id":"yam-souffle","title":"Yam Soufflé","cat":"Breads & Sides",
- "card":"yam-souffle.jpg","cook":0,
- "facts":[["Dish","Greased casserole"]],
+ "card":"yam-souffle.jpg","cook":30,
+ "facts":[["Oven","350°F"],["Bake","30 min"],["Dish","Greased casserole"]],
  "groups":[
    {"name":"Yams","items":[
      {"q":1,"u":"can","i":"sweet potatoes","n":"large can, vacuum packed; if packed in syrup, drain"},
@@ -1391,8 +1391,9 @@ RECIPES = [
    {"s":"Mash the sweet potatoes, then mix in the butter, sugar and vanilla well."},
    {"s":"Put in a greased casserole pan."},
    {"s":"Mix the topping ingredients until crumbly."},
-   {"s":"Sprinkle the topping over the sweet potatoes and bake.","added":True}],
- "notes":["The card doesn't give an oven temperature or baking time."]
+   {"s":"Sprinkle the topping over the sweet potatoes."},
+   {"s":"Bake at 350°F for 30 minutes.","t":30}],
+ "notes":[]
 },
 {
  "id":"spicy-tomato-sauce","title":"Spicy Tomato Sauce","cat":"Mains",
@@ -1444,7 +1445,8 @@ RECIPES = [
    {"s":"For the topping, mix the melted butter, milk and brown sugar in that order. Bring to a boil."},
    {"s":"Prick the hot cake with a fork so the topping will soak in evenly. Pour the topping over the hot cake, and continue pricking as you pour."},
    {"s":"Sprinkle with the nuts and press them into the glaze."}],
- "notes":["The card doesn't list any baking soda or baking powder. Was it left off?"]
+ "tips":["This is a dense cake. It doesn't use any baking soda or baking powder."],
+ "notes":[]
 },
 {
  "id":"pizza","title":"Pizza","cat":"Mains",
