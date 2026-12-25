@@ -1445,7 +1445,6 @@ RECIPES = [
    {"s":"For the topping, mix the melted butter, milk and brown sugar in that order. Bring to a boil."},
    {"s":"Prick the hot cake with a fork so the topping will soak in evenly. Pour the topping over the hot cake, and continue pricking as you pour."},
    {"s":"Sprinkle with the nuts and press them into the glaze."}],
- "tips":["This is a dense cake. It doesn't use any baking soda or baking powder."],
  "notes":[]
 },
 {
